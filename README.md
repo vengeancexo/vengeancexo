@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**vengeancexo/vengeancexo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I've been working on Data Structures & Algorithms (DSA) to strengthen my problem-solving skills and build a strong foundation for developing scalable applications. Below are my LeetCode statistics, along with my solutions to the **LeetCode 75** and **LeetCode 100 Most Liked** challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/VikyathXO?theme=dark&font=Cambay&ext=heatmap)
+
+### Coding Challenge Repositories
+
+- [LeetCode 75](https://github.com/vengeancexo/leetcode/tree/main/LeetCode-75)
+- [LeetCode Top 100 Liked](https://github.com/vengeancexo/leetcode/tree/main/LeetCode-Top-100-Liked)
+
+I've also been exploring data manipulation and database-related problem-solving using Pandas and SQL. I recently completed the **Introduction to Pandas** challenge. Here are my solutions.
+
+### Pandas & SQL
+
+- [Introduction to Pandas](https://github.com/vengeancexo/leetcode/tree/main/Introduction-to-Pandas)
